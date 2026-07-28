@@ -1174,12 +1174,3 @@ VALUES
   (1017, 'Ogerpon', 9, 'paldea', 'hearthflame-mask'),
   (1017, 'Ogerpon', 9, 'paldea', 'cornerstone-mask'),
   (1024, 'Terapagos', 9, 'paldea', 'stellar-form');
-
-SELECT
-  *
-FROM
-  pokedex
-ORDER BY
-  dexno ASC;
-GROUP BY
-  dexno

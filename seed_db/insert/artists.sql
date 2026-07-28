@@ -1,4 +1,4 @@
-INSERT IGNORE INTO artist (name, type, country, website, wikiLink)
+INSERT INTO artist (name, type, country, website, wikiLink)
 VALUES
     (
         'Mitsuhiro Arita',
@@ -27,4 +27,5 @@ VALUES
         NULL,
         NULL,
         'https://bulbapedia.bulbagarden.net/wiki/Tomoaki_Imakuni'
-    );
+    )
+ON CONFLICT (name) DO NOTHING;

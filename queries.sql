@@ -5,9 +5,9 @@ select
     count(*) as 'cards'
 from
     printed p
-    join `set` s on s.id = p.set_id
+    join set_released s on s.set_id = p.set_id
 group by
-    s.id;
+    s.set_id;
 
 -- count number of cards per pokemon
 select
@@ -62,6 +62,6 @@ select
 from
     printed p
     join pokedex d on p.dexNo = d.dexno
-    join `set` s on s.id = p.set_id
+    join set_released s on s.set_id = p.set_id
 where
     d.englishName = "Pikachu"
