@@ -15,12 +15,14 @@ sudo -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'password';" > /dev/
 echo "Granting privileges..."
 sudo -u postgres psql -c "GRANT ALL PRIVILEGES ON DATABASE pokedb TO postgres;"> /dev/null 2>&1
 
-python3 -m venv venv
-source venv/bin/activate
+python3 -m venv python/venv
+source python/venv/bin/activate
 
 pip install -r requirements.txt > /dev/null 2>&1
 
 echo "Seeding the database..."
-python3 seed.py
+python3 python/seed.py
 
 echo "Starting local application..."
+python python/app.py
+sudo -u postgres dropdb pokedb

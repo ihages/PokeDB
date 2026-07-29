@@ -1,9 +1,8 @@
 import psycopg2
-import dotenv
 import os
 
-create_file = "./seed_db/create.sql"
-insert_folder = "./seed_db/insert/"
+create_file = "./sql/seed_db/create.sql"
+insert_folder = "./sql/seed_db/insert/"
 seed_files =  ({"artists.sql":"artist",    "pokedex.sql":"pokedex","evolution.sql":"evolutions",    "set.sql":"set_released", "printed.sql":"printed"}
 )
 
