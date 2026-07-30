@@ -24,6 +24,12 @@ sudo ./run.sh
 
 doing the `./run.sh` with sudo will allow all the postgresql and python dependencies to be installed.
 
+## Demonstation
+
+[**Database final application – Watch Video**](https://www.loom.com/share/52df9ac8e23b46fa842b163eae9e7fee)
+
+[![Database final application](https://cdn.loom.com/sessions/thumbnails/52df9ac8e23b46fa842b163eae9e7fee-1ad8b1c966b89007-full-play.gif#t=0.1)](https://www.loom.com/share/52df9ac8e23b46fa842b163eae9e7fee)
+
 ## Data Disclosure
 
 Artificial Intelligence was used in this project for gathering some of the data used in the insert statements. For this reason, data may not be wholey accurate. Additionally, due to 30 years worth of constant data additions, the databases in this application are summaries of what the whole dataset would include. Dummy data was used for the list of printed cards in `seed_db/insert/printed.sql`.
