@@ -1,2 +1,3 @@
 a3.sql
-venv
+*/venv
+*/__pycache__
