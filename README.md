@@ -8,6 +8,16 @@ But google sheets was missing a lot.
 
 This project aimed to give my data a new form. A much, much better form. Unfortunately, I had to start small. I decided I wanted to start out by creating a database that held breif data about different pokemon and their cards.
 
+## Documentation
+
+All documentation (ER Diagrams, Requirements, and Schema) are stored at [/documentation](./documentation). Please download them to view.
+
+## SQL Code
+
+SQL for creating tables, filling them with data, and buisness-logic queries are visible in [/sql](./sql).
+
+The [queries](./sql/queries.sql) file has no impact on the program and exists for documentation purposes only. The [create](./sql/seed_db/create.sql) and [insert](./sql/seed_db/insert/) files are accessed and ran by [seed.py](./python/seed.py).
+
 ## How to run locally
 
 Because hosting a database is expensive, I am making you (lucky you!) run the database on your own device. But, as a trade for a sample of your computer's storage, I will do the entire building process for you! Aren't I so kind?
